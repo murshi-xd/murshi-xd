@@ -1,26 +1,32 @@
-<img src="Banner2.jpeg" alt="GitHub Banner" width="100%" />
+<img src="Banner2.jpeg" alt="Muhammed Murshid. Engineer. Explorer. Creator." width="100%" />
 
-# Hey there! I'm Murshi 👋🏼
-🚀 **Fullstack dev on a mission to build machines that think with your data.**<br>
-🛠️ Currently cooking up **AutoML Studio** – no-code EDA & ML pipelines, zero hassle.<br>
-📚 It started in 2019, a curious mind in motion — now mastering data, driven by devotion.<br>
-📊 Fuelled by data, driven to create smart systems that solve real problems.<br>
+# Hi, I'm Murshi 👋
 
-<div align="center">
-    <a href="https://www.linkedin.com/in/murshidpp/" target="_blank">
-        <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
-    </a>
-    <a href="mailto:muhammedmurshidpp0@gmail.com" target="_blank">
-        <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
-    </a>
-</div>
+I'm a software engineer in Preston, UK, working on applied AI, full-stack applications and cloud systems. I lead engineering for a telehealth platform at SAHA Care, and I have an MSc in Applied Data Science.
 
+[Website](https://murshi.dev) · [LinkedIn](https://www.linkedin.com/in/murshidpp/) · [Email](mailto:muhammedmurshidpp0@gmail.com)
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+## Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [AutoML Studio](https://github.com/murshi-xd/AutoML) | Web app for exploring a dataset and training a regression model without code. Each step runs in a tracked pipeline. | React, Flask, ZenML, MLflow, MongoDB |
+| [NYC taxi trip duration](https://github.com/murshi-xd/NYC-taxi-eda-and-trip-duration-prediction) | Analyses 10.9 million taxi trips and predicts how long a trip will take, to within 3.2 minutes on average. | Python, pandas, scikit-learn, XGBoost |
+| [murshi.dev](https://github.com/murshi-xd/murshi.dev) | My website, with project case studies and learning paths on AI engineering and system design. | Next.js, TypeScript, Tailwind CSS |
+| [Pizza sales analysis](https://github.com/murshi-xd/Pizza-sales-analysis) | Dashboards showing revenue, order volumes and best-selling products. | SQL, Tableau, Excel |
+
+## What I work with
+
+- **AI and machine learning:** LangGraph, retrieval, tool calling, scikit-learn, MLflow
+- **Backend:** Python, FastAPI, Flask, Node.js
+- **Frontend:** React, Next.js, TypeScript
+- **Data:** PostgreSQL, MongoDB, SQL, pandas, Power BI
+- **Cloud:** AWS, Docker, Terraform, GitHub Actions
+
+AWS Certified Cloud Practitioner · Professional Member of BCS (MBCS)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/murshi-xd/murshi-xd/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/murshi-xd/murshi-xd/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/murshi-xd/murshi-xd/output/github-snake.svg" />
+  <img alt="Animation of a snake moving through my GitHub contribution graph" src="https://raw.githubusercontent.com/murshi-xd/murshi-xd/output/github-snake.svg" />
 </picture>
