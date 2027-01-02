@@ -1,4 +1,4 @@
-<img src="Banner2.jpeg" alt="Muhammed Murshid. Engineer. Explorer. Creator." width="100%" />
+<img src="AI Workflow Integration Desk Banner.png" alt="Muhammed Murshid. Engineer. Explorer. Creator." width="100%" />
 
 # Hi, I'm Murshi 👋
 
