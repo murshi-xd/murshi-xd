@@ -12,6 +12,7 @@ I'm a software engineer in Preston, UK, working on applied AI, full-stack applic
 |---|---|---|
 | [AutoML Studio](https://github.com/murshi-xd/AutoML) | Web app for exploring a dataset and training a regression model without code. Each step runs in a tracked pipeline. | React, Flask, ZenML, MLflow, MongoDB |
 | [FitTalk](https://github.com/murshi-xd/FitTalk) | Real-time chat app with a health and fitness assistant that answers from your own documents. | React, Node.js, Socket.IO, LangChain, MongoDB |
+| [Geometry-aware retrieval](https://github.com/murshi-xd/geometry-aware-retrieval) | Research into whether the shape of an embedding space can improve vector search or reveal when it fails. Mostly negative results, with every phase documented. | Python, NumPy, scikit-learn, Sentence Transformers |
 | [NYC taxi trip duration](https://github.com/murshi-xd/NYC-taxi-eda-and-trip-duration-prediction) | Analyses 10.9 million taxi trips and predicts how long a trip will take, to within 3.2 minutes on average. | Python, pandas, scikit-learn, XGBoost |
 | [murshi.dev](https://github.com/murshi-xd/murshi.dev) | My website, with project case studies and learning paths on AI engineering and system design. | Next.js, TypeScript, Tailwind CSS |
 | [Pizza sales analysis](https://github.com/murshi-xd/Pizza-sales-analysis) | Dashboards showing revenue, order volumes and best-selling products. | SQL, Tableau, Excel |
